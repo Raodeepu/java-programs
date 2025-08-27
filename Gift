@@ -1,0 +1,22 @@
+class Gift{
+    int budget;
+    String towhom;
+    String Date;
+    Gift(){
+        System.out.println("bingoo..");
+    }
+}
+
+
+class Main{
+    public static void main(String args[]){
+        Gift gift1 = new Gift();
+        Gift gift2 = new Gift();
+        gift1.towhom = "anushka";
+        gift1.budget = 2000;
+        gift1.Date = "17 March";
+        System.out.println(gift1.towhom);
+        System.out.println(gift1.budget);
+        System.out.println(gift1.Date);
+    }
+}
